@@ -278,7 +278,7 @@
    */
   function loadSampleImage() {
     if (state.isBusy) return;
-    const src = window.SAMPLE_IMAGE_DATA_URL || 'assets/sample.jpg';
+    const src = window.SAMPLE_IMAGE_DATA_URL || 'Assets/sample.jpg';
     const img = new Image();
     img.onload = () => loadFromHtmlImage(img, 'sample.jpg');
     img.onerror = () => alert("Can't load sample image.");

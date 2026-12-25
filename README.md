@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Assets/logo.png" alt="Seam Carving Studio Logo" />
+</p>
+
 <h1 align="center">Seam Carving Studio</h1>
 
 <p align="center">
@@ -6,12 +10,17 @@
 
 ## Features
 
-- **Forward Energy seam carving** — JavaScript port of `Retargeter` / `ImageProc` using flat typed arrays (`Int32Array`, `Uint8Array`, `Uint32Array`) and incremental DP updates for fast horizontal and vertical retargeting.
-- **Shrink & stretch images** — Resize by exact pixel dimensions with live delta badges, or drag the interactive right, bottom, and corner resize handles to retarget directly on the canvas.
+- **Forward Energy seam carving** — JavaScript port of `Retargeter` / `ImageProc` using flat typed arrays (`Int32Array`,
+  `Uint8Array`, `Uint32Array`) and incremental DP updates for fast horizontal and vertical retargeting.
+- **Shrink & stretch images** — Resize by exact pixel dimensions with live delta badges, or drag the interactive right,
+  bottom, and corner resize handles to retarget directly on the canvas.
 - **Seam visualization** — Preview computed seams overlaid in red before applying, and clear the preview at any time.
-- **Multiple image sources** — Open local files, drag & drop onto the viewport, paste an image or link from the clipboard, load from a URL (`https://...` or `data:image/...`), or launch with the built-in sample photo.
-- **Non-blocking progress UI** — Asynchronous seam computation yields periodically with a live progress bar and **Cancel** button for large operations.
-- **Large image advisory** — Automatically warns when an image exceeds 900 px and offers a one-click **Scale Down ÷2** option.
+- **Multiple image sources** — Open local files, drag & drop onto the viewport, paste an image or link from the
+  clipboard, load from a URL (`https://...` or `data:image/...`), or launch with the built-in sample photo.
+- **Non-blocking progress UI** — Asynchronous seam computation yields periodically with a live progress bar and
+  **Cancel** button for large operations.
+- **Large image advisory** — Automatically warns when an image exceeds 900 px and offers a one-click **Scale Down ÷2**
+  option.
 - **Undo, reset & PNG export** — Full undo stack, one-click reset to the original image, and instant **Save as PNG**.
 - **Privacy-first** — Everything runs locally in your browser with no backend or build step.
 
@@ -48,6 +57,8 @@ Then visit `http://localhost:8000`.
 - [`index.html`](index.html) — App shell, toolbar, retarget controls, and canvas workspace.
 - [`styles.css`](styles.css) — Layout, theme, resize frame handles, and overlays.
 - [`js/imageProc.js`](js/imageProc.js) — `Retargeter` and `ImageProc` Forward Energy seam carving engine.
-- [`js/app.js`](js/app.js) — UI wiring, drag-to-resize handles, URL/file/clipboard loading, undo stack, and progress control.
+- [`js/app.js`](js/app.js) — UI wiring, drag-to-resize handles, URL/file/clipboard loading, undo stack, and progress
+  control.
 - [`js/sampleImage.js`](js/sampleImage.js) — Embedded sample image loader.
-- [`assets/sample.jpg`](assets/sample.jpg) — Default sample photograph.
+- [`Assets/logo.png`](Assets/logo.png) — App logo (`128×128`).
+- [`Assets/sample.jpg`](Assets/sample.jpg) — Default sample photograph.
