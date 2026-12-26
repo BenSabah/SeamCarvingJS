@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="Assets/logo.png" alt="Seam Carving Studio Logo" />
-</p>
+<div align="center">
+
+![Seam Carving Studio Logo](Assets/logo.png)
+
+</div>
 
 <h1 align="center">Seam Carving Studio</h1>
 
